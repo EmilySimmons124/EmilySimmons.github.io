@@ -40,15 +40,16 @@ header:
   .osp-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 1em 0 0.4em; }
   .osp-photos a { display: block; line-height: 0; }
   .osp-photos img {
-    height: 140px; width: auto; max-width: 100%; object-fit: cover;
+    height: 120px; width: auto; max-width: 100%; object-fit: cover;
     border-radius: 6px; border: 1px solid #dfe3e8; transition: transform 0.15s, box-shadow 0.15s;
   }
   .osp-photos img:hover { transform: scale(1.03); box-shadow: 0 3px 10px rgba(0,0,0,0.15); }
+  .osp-photos.osp-row2 { margin-top: 0; }
   .osp-cad { display: block; width: 100%; max-width: 640px; height: 380px; margin: 0.5em auto 0; border: 0; border-radius: 6px; }
 
   @media (max-width: 600px) {
     .osp-project { padding: 1.1em 1em 1em; }
-    .osp-photos img { height: 105px; }
+    .osp-photos img { height: 90px; }
     .osp-top { position: static; display: block; margin-bottom: 0.5em; }
   }
 </style>
@@ -87,9 +88,10 @@ The case went through two prototypes before the final design. The first prototyp
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_back.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_back.jpg" alt="Back of the phone case"></a>
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_front.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_front.jpg" alt="Front of the phone case"></a>
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_back2.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_back2.jpg" alt="Back of the phone case, design 2"></a>
+</div>
+<div class="osp-photos osp-row2">
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_front2.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_front2.jpg" alt="Front of the phone case, design 2"></a>
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_bottom.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_bottom.jpg" alt="Bottom of the phone case"></a>
-  <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_camera_covers.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_camera_covers.jpg" alt="Camera cover versions"></a>
   <a href="/EmilySimmons.github.io/assets/img/other_projects/phone_prototypes.jpg" target="_blank"><img src="/EmilySimmons.github.io/assets/img/other_projects/phone_prototypes.jpg" alt="Phone case prototypes"></a>
 </div>
 
